@@ -1,0 +1,8 @@
+node_modules/
+storageState.json
+fb_session.json
+*.json.bak
+data/
+output/
+.env
+.DS_Store

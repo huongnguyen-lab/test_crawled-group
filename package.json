@@ -1,0 +1,24 @@
+{
+  "name": "fb_group_dashboard",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "login": "node save_login.js",
+    "get-posts": "node scripts/features/get-post-info/index.js",
+    "get-comments": "node scripts/get_all_comments.js",
+    "get-content": "node scripts/get_post_content.js",
+    "get-stats": "node scripts/get_post_stats.js",
+    "crawl:auto": "node scripts/scheduler.js",
+    "crawl:auto:3h": "CRAWL_INTERVAL_HOURS=3 node scripts/scheduler.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "csv-writer": "^1.6.0",
+    "dotenv": "^17.3.1",
+    "playwright": "^1.58.2"
+  }
+}
